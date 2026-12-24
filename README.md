@@ -1,6 +1,6 @@
 # videos-los-gurises
 
-De acá Lucas va a poder ver los 5 videos que le publiquemos por mes.
+De acá el dueño va a poder ver los 5 videos que le publiquemos por mes.
 
 **Página para el cliente:** https://eminavarro0890-bot.github.io/videos-los-gurises/
 
